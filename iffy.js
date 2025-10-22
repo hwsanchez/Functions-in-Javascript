@@ -5,7 +5,7 @@
     return num !== 5 ? iffy(num) : console.log('Done!');
 })(num = 0);
 
-// Iffys do NOT pollute the global object namespace!
+// Iffys do NOT pollute the global object namespace! Cool!
 
 //Global:
 const x = 'whatever';
